@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Manex automatiza con IA las tareas repetitivas de tu WhatsApp e Instagram. Para negocios gastronómicos de Punta del Este y Maldonado." />
+  <title>Manex — Automatización con IA para tu negocio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Fondo animado con blobs -->
+  <div class="bg" aria-hidden="true">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+    <!-- Noise overlay para evitar banding -->
+    <svg class="noise" xmlns="http://www.w3.org/2000/svg" width="300" height="300">
+      <filter id="noise-filter">
+        <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/>
+        <feColorMatrix type="saturate" values="0"/>
+      </filter>
+      <rect width="100%" height="100%" filter="url(#noise-filter)" opacity="1"/>
+    </svg>
+  </div>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="Manex — inicio">
+        <span class="logo-text">Manex</span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <a href="#como-funciona" class="nav-link">Cómo funciona</a>
+        <a href="#servicios" class="nav-link">Servicios</a>
+        <a href="#demo" class="nav-link">Demo</a>
+        <a href="#contacto" class="nav-link nav-cta">Hablemos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ============================================================
+         1. HERO
+    ============================================================ -->
+    <section class="hero" aria-labelledby="hero-headline">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <span class="badge">Punta del Este · Maldonado · Uruguay</span>
+          <h1 id="hero-headline">
+            Tu negocio nunca más pierde un cliente
+            <span class="grad">por no responder a tiempo.</span>
+          </h1>
+          <p class="hero-sub">
+            Automatizamos con IA las tareas repetitivas de tu WhatsApp e Instagram,
+            para que tu equipo se enfoque en lo que importa.
+          </p>
+          <div class="hero-ctas">
+            <a
+              href="https://wa.me/59893804580?text=Hola%20Manex%2C%20vi%20la%20landing"
+              class="btn btn-primary"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Hablar por WhatsApp con Manex"
+            >
+              <!-- WhatsApp icon -->
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+              </svg>
+              Hablemos por WhatsApp
+            </a>
+            <a href="#demo" class="btn btn-ghost">
+              Ver demo en vivo
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <path d="M12 5v14M5 12l7 7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Preview de chat en el hero (decorativo) -->
+        <div class="glass hero-chat" aria-hidden="true">
+          <div class="chat-header-mini">
+            <div class="chat-avatar-mini">RL</div>
+            <div>
+              <div class="chat-name-mini">Asistente Rotisería La Esquina</div>
+              <div class="chat-status-mini">
+                <span class="status-dot"></span>en línea
+              </div>
+            </div>
+          </div>
+          <div class="bubble bot">¡Hola! 👋 Soy el asistente. ¿Querés ver el menú del día o hacer un pedido?</div>
+          <div class="bubble user">qué hay de menú hoy?</div>
+          <div class="bubble bot">Hoy: 🍝 Canelones ($420), 🥩 Milanesa con puré ($380), 🍗 Pollo al horno ($350). ¿Te tomo el pedido?</div>
+          <div class="bubble user">sí, quiero milanesa para llevar</div>
+          <div class="bubble bot">¡Perfecto! Decime tu nombre y dirección y confirmamos en 2 minutos. 📝</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         2. CÓMO FUNCIONA
+    ============================================================ -->
+    <section id="como-funciona" class="section" aria-labelledby="como-funciona-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">El proceso</span>
+          <h2 id="como-funciona-title">En tres pasos, tu negocio trabaja solo</h2>
+        </div>
+        <div class="grid-3">
+
+          <article class="glass card">
+            <div class="card-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"/>
+                <path d="m21 21-4.35-4.35"/>
+                <path d="M11 8v6M8 11h6" stroke-width="2"/>
+              </svg>
+            </div>
+            <h3>Detectamos lo repetitivo</h3>
+            <p>Analizamos qué mensajes responde tu equipo una y otra vez: pedidos, horarios, precios, reservas. Ahí está el tiempo que podés recuperar.</p>
+          </article>
+
+          <article class="glass card">
+            <div class="card-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M12 2a10 10 0 1 0 10 10"/>
+                <path d="M12 8v4l3 3"/>
+                <path d="M18 2v4h4"/>
+                <path d="M22 2 18 6"/>
+              </svg>
+            </div>
+            <h3>Automatizamos con IA</h3>
+            <p>Construimos un agente que responde en tu nombre: 24/7, al instante, con el tono de tu negocio. Sin que nadie de tu equipo tenga que mirar el teléfono.</p>
+          </article>
+
+          <article class="glass card">
+            <div class="card-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                <path d="m2 17 10 5 10-5"/>
+                <path d="m2 12 10 5 10-5"/>
+              </svg>
+            </div>
+            <h3>Tu equipo crece de verdad</h3>
+            <p>Con las consultas básicas cubiertas, tu gente atiende en persona, cocina mejor y cierra más ventas. El bot hace el trabajo chato; las personas hacen el trabajo que importa.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         3. SERVICIOS
+    ============================================================ -->
+    <section id="servicios" class="section" aria-labelledby="servicios-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Servicios y precios</span>
+          <h2 id="servicios-title">Sin letra chica, con precio real</h2>
+          <p class="section-sub">Precios en USD. Todos los servicios incluyen configuración inicial, pruebas y soporte en los primeros 30 días.</p>
+        </div>
+        <div class="grid-2">
+
+          <article class="glass card service-card">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+              </svg>
+            </div>
+            <h3>Asistente WhatsApp con IA</h3>
+            <p class="service-desc">Tu negocio responde solo: pedidos, preguntas frecuentes, horarios.</p>
+            <div class="price-block">
+              <span class="price">$150–$200</span>
+              <span class="price-label">setup único</span>
+            </div>
+            <div class="price-recurring">+ $30/mes</div>
+            <ul class="service-includes">
+              <li>Bot configurado con tu menú y horarios</li>
+              <li>Respuestas en menos de 5 segundos</li>
+              <li>Deriva a humano cuando es necesario</li>
+              <li>30 días de soporte incluidos</li>
+            </ul>
+          </article>
+
+          <article class="glass card service-card">
+            <div class="service-icon service-icon--multi">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+              </svg>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="margin-left:-4px">
+                <defs>
+                  <linearGradient id="ig-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#f09433"/>
+                    <stop offset="25%" stop-color="#e6683c"/>
+                    <stop offset="50%" stop-color="#dc2743"/>
+                    <stop offset="75%" stop-color="#cc2366"/>
+                    <stop offset="100%" stop-color="#bc1888"/>
+                  </linearGradient>
+                </defs>
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5" stroke="url(#ig-grad)" stroke-width="1.8" fill="none"/>
+                <circle cx="12" cy="12" r="4" stroke="url(#ig-grad)" stroke-width="1.8" fill="none"/>
+                <circle cx="17.5" cy="6.5" r="1.2" fill="url(#ig-grad)"/>
+              </svg>
+            </div>
+            <div class="badge-popular">Más popular</div>
+            <h3>Chatbot WhatsApp + Instagram</h3>
+            <p class="service-desc">Cubrís los dos canales donde llega la mayoría de tus clientes.</p>
+            <div class="price-block">
+              <span class="price">$200–$400</span>
+              <span class="price-label">setup único</span>
+            </div>
+            <div class="price-recurring">+ $40/mes</div>
+            <ul class="service-includes">
+              <li>Bot en WhatsApp e Instagram DMs</li>
+              <li>Un solo panel para ver todo</li>
+              <li>Respuesta a comentarios automatizada</li>
+              <li>30 días de soporte incluidos</li>
+            </ul>
+          </article>
+
+          <article class="glass card service-card">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
+              </svg>
+            </div>
+            <h3>Automatización de proceso interno</h3>
+            <p class="service-desc">Conectamos tus apps para que los datos fluyan solos: pedidos, hojas de cálculo, notificaciones.</p>
+            <div class="price-block">
+              <span class="price">$150–$300</span>
+              <span class="price-label">setup único</span>
+            </div>
+            <div class="price-recurring">sin mensualidad</div>
+            <ul class="service-includes">
+              <li>Integración con Google Sheets, Notion, etc.</li>
+              <li>Notificaciones automáticas al equipo</li>
+              <li>Sin código para tu equipo</li>
+              <li>30 días de soporte incluidos</li>
+            </ul>
+          </article>
+
+          <article class="glass card service-card">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3>Seguimiento de clientes y leads</h3>
+            <p class="service-desc">El bot registra cada consulta, hace el seguimiento automático y avisa cuando alguien está listo para comprar.</p>
+            <div class="price-block">
+              <span class="price">$200–$350</span>
+              <span class="price-label">setup único</span>
+            </div>
+            <div class="price-recurring">sin mensualidad</div>
+            <ul class="service-includes">
+              <li>CRM liviano integrado</li>
+              <li>Recordatorios automáticos</li>
+              <li>Reporte semanal de actividad</li>
+              <li>30 días de soporte incluidos</li>
+            </ul>
+          </article>
+
+          <article class="glass card service-card service-card--full">
+            <div class="service-card--full__main">
+              <div class="service-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                  <line x1="8" y1="21" x2="16" y2="21"/>
+                  <line x1="12" y1="17" x2="12" y2="21"/>
+                  <path d="m8 9 3 3-3 3"/>
+                  <line x1="13" y1="15" x2="16" y2="15"/>
+                </svg>
+              </div>
+              <div class="badge-meta">Lo que estás viendo</div>
+              <h3>Landing pages modernas (como esta)</h3>
+              <p class="service-desc">Sitios web con identidad fuerte, efecto liquid glass y demos interactivos integrados. Si te gusta esta página, podemos hacerte una así para tu negocio.</p>
+              <div class="price-block">
+                <span class="price">$300–$600</span>
+                <span class="price-label">setup único</span>
+              </div>
+              <div class="price-recurring">sin mensualidad</div>
+            </div>
+            <ul class="service-includes service-card--full__includes">
+              <li>Diseño a medida con efecto liquid glass</li>
+              <li>Demos interactivos integrados (chatbot, formularios, reservas)</li>
+              <li>Performance Lighthouse 95+ y mobile-first</li>
+              <li>Listo para deployar en Vercel, Netlify o Hostinger</li>
+              <li>30 días de soporte y ajustes incluidos</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         4. DEMO INTERACTIVO DEL CHATBOT
+    ============================================================ -->
+    <section id="demo" class="section section--demo" aria-labelledby="demo-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Demo interactivo</span>
+          <h2 id="demo-title">Probalo ahora — así es como tu cliente ve tu negocio</h2>
+          <p class="section-sub">Escribí cualquier cosa. El bot responde como si fuera el asistente real de una rotisería.</p>
+        </div>
+
+        <div class="glass demo-wrapper">
+          <!-- Header tipo WhatsApp -->
+          <div class="wa-header">
+            <div class="wa-back">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="2.5" aria-hidden="true">
+                <path d="M19 12H5M12 5l-7 7 7 7"/>
+              </svg>
+            </div>
+            <div class="wa-avatar">RL</div>
+            <div class="wa-info">
+              <div class="wa-name">Asistente Rotisería La Esquina</div>
+              <div class="wa-status">
+                <span class="status-dot status-dot--green"></span>
+                en línea
+              </div>
+            </div>
+            <div class="wa-actions" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="2" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13 19.79 19.79 0 0 1 1.61 4.39 2 2 0 0 1 3.6 2.22h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.08 6.08l.97-.97a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Área de mensajes -->
+          <div
+            class="chat-messages"
+            id="chat-messages"
+            role="log"
+            aria-live="polite"
+            aria-atomic="false"
+            aria-label="Conversación con el asistente"
+          ></div>
+
+          <!-- Input -->
+          <div class="chat-input-area">
+            <label for="chat-input" class="sr-only">Escribí tu mensaje</label>
+            <input
+              type="text"
+              id="chat-input"
+              class="chat-input"
+              placeholder="Escribí algo, ej: hola, qué hay de menú hoy"
+              autocomplete="off"
+              aria-label="Escribí tu mensaje al asistente"
+            />
+            <button
+              class="chat-send"
+              id="chat-send"
+              aria-label="Enviar mensaje"
+              type="button"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"/>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <p class="demo-note">
+          Esta es una demo simulada. Cuando lo conectés a tu negocio real, responde con tu información exacta.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         5. GARANTÍA + PRO-BONO
+    ============================================================ -->
+    <section class="section section--garantia" aria-labelledby="garantia-title">
+      <div class="container">
+        <div class="glass garantia-banner">
+          <div class="garantia-col">
+            <div class="garantia-icon">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+            </div>
+            <h2 id="garantia-title">Garantía 7 días</h2>
+            <p>Si en los primeros 7 días la automatización no funciona como prometimos, no pagás. Sin preguntas, sin letra chica.</p>
+          </div>
+          <div class="garantia-divider" aria-hidden="true"></div>
+          <div class="garantia-col">
+            <div class="garantia-icon garantia-icon--accent">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                <path d="m2 17 10 5 10-5"/>
+                <path d="m2 12 10 5 10-5"/>
+              </svg>
+            </div>
+            <h3>Primer cliente: pro-bono</h3>
+            <p>Estamos arrancando y queremos demostrar resultados reales. Si sos el primero, lo hacemos gratis a cambio de tu testimonio.</p>
+            <a
+              href="https://wa.me/59893804580?text=Hola%20Manex%2C%20vi%20la%20landing"
+              class="btn btn-primary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Quiero ser el primero
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         6. CLIENTE IDEAL
+    ============================================================ -->
+    <section class="section" aria-labelledby="ideal-title">
+      <div class="container">
+        <div class="ideal-grid">
+          <div class="ideal-text">
+            <span class="section-label">¿Esto es para vos?</span>
+            <h2 id="ideal-title">Trabajamos con negocios que se parecen a este</h2>
+            <ul class="ideal-list" aria-label="Perfil de cliente ideal">
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M20 6 9 17l-5-5"/>
+                  </svg>
+                </span>
+                <span>Negocios gastronómicos con mucho volumen de WhatsApp</span>
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M20 6 9 17l-5-5"/>
+                  </svg>
+                </span>
+                <span>Comercios locales que pierden pedidos por no responder a tiempo</span>
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M20 6 9 17l-5-5"/>
+                  </svg>
+                </span>
+                <span>Equipos sin área digital que quieren crecer sin contratar</span>
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M20 6 9 17l-5-5"/>
+                  </svg>
+                </span>
+                <span>Negocios en Uruguay (Punta del Este, Maldonado y alrededores)</span>
+              </li>
+            </ul>
+          </div>
+          <div class="glass ideal-visual" aria-hidden="true">
+            <div class="visual-stats">
+              <div class="stat-item">
+                <div class="stat-number grad">24/7</div>
+                <div class="stat-label">Respuesta automática</div>
+              </div>
+              <div class="stat-divider"></div>
+              <div class="stat-item">
+                <div class="stat-number grad">&lt; 5s</div>
+                <div class="stat-label">Tiempo de respuesta</div>
+              </div>
+              <div class="stat-divider"></div>
+              <div class="stat-item">
+                <div class="stat-number grad">0</div>
+                <div class="stat-label">Clientes perdidos por silencio</div>
+              </div>
+            </div>
+            <div class="visual-tagline">
+              Tu equipo duerme.<br/>El bot trabaja.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         7. CTA FINAL
+    ============================================================ -->
+    <section id="contacto" class="section section--cta" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="glass cta-block">
+          <h2 id="cta-title">¿Listo para automatizar tu negocio?</h2>
+          <p>Hablemos por WhatsApp — en 15 minutos te decimos si podemos ayudarte y cuánto cuesta.</p>
+          <div class="cta-actions">
+            <a
+              href="https://wa.me/59893804580?text=Hola%20Manex%2C%20vi%20la%20landing"
+              class="btn btn-primary btn--large"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Contactar a Manex por WhatsApp"
+            >
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+              </svg>
+              Hablemos por WhatsApp
+            </a>
+            <a href="mailto:manex.soporte@gmail.com" class="btn btn-ghost">
+              manex.soporte@gmail.com
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-text logo-text--sm">Manex</span>
+        <span class="footer-tagline">Automatización con IA · Punta del Este · Uruguay</span>
+      </div>
+      <div class="footer-links">
+        <a
+          href="https://instagram.com/manex.ai"
+          class="footer-link"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram de Manex"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect width="20" height="20" x="2" y="2" rx="5" ry="5" stroke="currentColor" stroke-width="1.8"/>
+            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/>
+            <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/>
+          </svg>
+          @manex.ai
+        </a>
+        <a
+          href="https://wa.me/59893804580?text=Hola%20Manex%2C%20vi%20la%20landing"
+          class="footer-link"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="WhatsApp de Manex"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+          </svg>
+          +598 93 804 580
+        </a>
+      </div>
+      <p class="footer-copy">Manex &copy; 2026 · Punta del Este · Uruguay</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
